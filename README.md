@@ -15,4 +15,6 @@ optimality and efficiency against uninformed search
 preserving the Minimax decision
 # AI-Lab-Task-06-
 Apply tokenization, text embeddings and chunking to build a traceable text-retrieval pipeline, compare
-its behavior and explain its limitations
+its behavior and explain its limitations . 
+# AI-Lab-Task-07-
+ Revise the concepts and practical skills from Labs 1-6 through one small integrated AI problem.
