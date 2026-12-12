@@ -18,3 +18,6 @@ Apply tokenization, text embeddings and chunking to build a traceable text-retri
 its behavior and explain its limitations . 
 # AI-Lab-Task-07-
  Revise the concepts and practical skills from Labs 1-6 through one small integrated AI problem.
+# AI-Lab-Task-08-
+ Prepare for the mid-term by completing one easy integrated practical that revises the concepts and
+coding skills from Labs 1-7. PEAS specification and explain which Labs 1-7 concepts are used.
